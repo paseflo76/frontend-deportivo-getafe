@@ -21,7 +21,7 @@ const escudos = {
   'BRAVO GETAFE': '/assets/escudos/bravo-getafe.png',
   'CELTIC DE ESPARTA': '/assets/escudos/celtic-de-esparta.png',
   'CHACARITAS GETAFE': '/assets/escudos/chacaritas-getafe.png',
-  'DEPORTIVO GETAFE': '/assets/escudos/deportivo-getafe.png',
+  'DEPORTIVO GETAFE': '/assets/deportivo.png',
   'G.E AIRBUS': '/assets/escudos/ge-airbus.png',
   'LOS BRASAS': '/assets/escudos/los-brasas.png',
   'OLIMPIC DE UCRANIA': '/assets/escudos/olimpic-de-ucrania.png',
