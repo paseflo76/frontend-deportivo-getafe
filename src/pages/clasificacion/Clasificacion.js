@@ -18,6 +18,24 @@ import {
 } from '../../utils/data.js'
 
 // ======================================================
+// ESCUDOS DE LOS EQUIPOS
+// ======================================================
+
+const escudos = {
+  'ARSENAL GETAFE': '/assets/escudos/arsenal-getafe.png',
+  'BRAVO GETAFE': '/assets/escudos/bravo-getafe.png',
+  'CELTIC DE ESPARTA': '/assets/escudos/celtic-de-esparta.png',
+  'CHACARITAS GETAFE': '/assets/escudos/chacaritas-getafe.png',
+  'DEPORTIVO GETAFE': '/assets/deportivo.png',
+  'G.E AIRBUS': '/assets/escudos/ge-airbus.png',
+  'LOS BRASAS': '/assets/escudos/los-brasas.png',
+  'OLIMPIC DE UCRANIA': '/assets/escudos/olimpic-de-ucrania.png',
+  'SAN FRANCIS FC': '/assets/escudos/san-francis-fc.png',
+  'CAFETEROS FC': '/assets/escudos/cafeteros-fc.png',
+  'CERVEZAS CLUB': '/assets/escudos/cervezas-club.png'
+}
+
+// ======================================================
 // SANCIONES
 // ======================================================
 
@@ -270,9 +288,11 @@ async function renderClasificacion(container) {
         tr.classList.add('primero')
       }
 
+      // FILA DE CLASIFICACIÓN
+
       tr.innerHTML = `
         <td>${index + 1}</td>
-        <td>${e.equipo}</td>
+        <td class="equipo-columna"></td>
         <td>${e.puntos}</td>
         <td>${e.jugados}</td>
         <td>${e.ganados}</td>
@@ -282,6 +302,32 @@ async function renderClasificacion(container) {
         <td>${e.gc}</td>
         <td>${e.gf - e.gc}</td>
       `
+
+      // ==================================================
+      // ESCUDO Y NOMBRE DEL EQUIPO
+      // ==================================================
+
+      const equipoCell = tr.querySelector('.equipo-columna')
+
+      const nombreNormalizado = e.equipo.trim().toUpperCase()
+
+      const rutaEscudo = escudos[nombreNormalizado]
+
+      if (rutaEscudo) {
+        const img = document.createElement('img')
+
+        img.src = rutaEscudo
+        img.alt = `Escudo ${e.equipo}`
+        img.className = 'escudo-clasificacion'
+
+        equipoCell.appendChild(img)
+      }
+
+      const nombreEquipo = document.createElement('span')
+
+      nombreEquipo.textContent = e.equipo
+
+      equipoCell.appendChild(nombreEquipo)
 
       // ==================================================
       // SANCIONES
