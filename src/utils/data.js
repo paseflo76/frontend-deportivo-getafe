@@ -166,10 +166,10 @@ export const calendario = [
     { fecha: '13-12-26' },
     { local: 'OLIMPIC DE UCRANIA', visitante: 'CAFETEROS FC' },
     { local: 'G.E AIRBUS', visitante: 'BRAVO GETAFE' },
-    { local: 'CHACARITAS GETAFE', visitante: 'DEPORTIVO GETAFE' },
+    { local: 'CELTIC DE ESPARTA', visitante: 'DEPORTIVO GETAFE' },
     { local: 'ARSENAL GETAFE', visitante: 'LOS BRASAS' },
     { local: 'CERVEZAS CLUB', visitante: 'SAN FRANCIS FC' },
-    { descansa: 'CELTIC DE ESPARTA' }
+    { descansa: 'CHACARITAS GETAFE' }
   ],
 
   // JORNADA 10
